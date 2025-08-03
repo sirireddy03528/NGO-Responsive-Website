@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Volunteer | Helping Hands</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="container">
+      <h1 class="logo">Helping Hands</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="volunteer.html" class="active">Volunteer</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="form-section">
+    <div class="container">
+      <h2>Volunteer With Us</h2>
+      <form id="volunteerForm">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+        <select id="interest" required>
+          <option value="">Select Interest Area</option>
+          <option>Teaching</option>
+          <option>Food Service</option>
+          <option>Medical Aid</option>
+          <option>Fundraising</option>
+        </select>
+        <button type="submit">Submit</button>
+      </form>
+      <p id="formMessage" class="success"></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Helping Hands NGO. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
